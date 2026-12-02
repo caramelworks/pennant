@@ -1,0 +1,9 @@
+{
+  "name": "caramel/pennant",
+  "version": "0.1.0",
+  "description": "Feature flags for Caramel — a port of Laravel Pennant",
+  "require": {},
+  "providers": ["caramel::pennant::PennantServiceProvider"],
+  "config": "config.hpp",
+  "migrations": ["create_features_table"]
+}
